@@ -23,7 +23,7 @@ Name | Type | Description  | Required | Notes
 **return_url** | Option<**String**> |  |  |
 **username** | Option<**String**> |  |  |
 **password** | Option<**String**> |  |  |
-**remember_me** | Option<**String**> |  |  |
+**remember_me** | Option<**bool**> |  |  |
 
 ### Return type
 
@@ -43,7 +43,7 @@ Name | Type | Description  | Required | Notes
 
 ## get_login_sso
 
-> get_login_sso(return_url)
+> get_login_sso(return_url, remember_me)
 
 
 ### Parameters
@@ -52,6 +52,7 @@ Name | Type | Description  | Required | Notes
 Name | Type | Description  | Required | Notes
 ------------- | ------------- | ------------- | ------------- | -------------
 **return_url** | Option<**String**> |  |  |
+**remember_me** | Option<**bool**> |  |  |[default to false]
 
 ### Return type
 
